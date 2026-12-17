@@ -1,52 +1,54 @@
 
+// Mobile navigation
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
-const themeToggle = document.getElementById("themeToggle");
 
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("show");
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("show");
+// Close mobile menu after selecting a link
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
     });
 });
 
-themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("light");
-    themeToggle.textContent =
-        document.body.classList.contains("light") ? "☀" : "☾";
+// Dark and light theme
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("dark");
+
+    if (document.body.classList.contains("dark")) {
+        themeToggle.textContent = "☀";
+    } else {
+        themeToggle.textContent = "☾";
+    }
 });
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
+// Frontend form validation
 const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", function (event) {
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
     const message = document.getElementById("message").value.trim();
-    const status = document.getElementById("formStatus");
+
+    if (!name || !email || !message) {
+        event.preventDefault();
+        formMessage.textContent = "Please fill in all fields.";
+        return;
+    }
 
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (name.length < 2) {
-        event.preventDefault();
-        status.textContent = "Please enter a valid name.";
-        return;
-    }
-
     if (!emailPattern.test(email)) {
         event.preventDefault();
-        status.textContent = "Please enter a valid email.";
+        formMessage.textContent = "Please enter a valid email address.";
         return;
     }
 
-    if (message.length < 10) {
-        event.preventDefault();
-        status.textContent = "Message must contain at least 10 characters.";
-        return;
-    }
+    // The form is submitted to contact.php after validation.
 });
