@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a Computer Science Engineering student.">
+    <title>Sandeep Kumar | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">SK<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeToggle" aria-label="Toggle theme">☾</button>
+        <button id="menuToggle" class="menu-btn" aria-label="Toggle navigation">☰</button>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="tag">COMPUTER SCIENCE ENGINEERING STUDENT</p>
+            <h1>Hi, I'm <span>Sandeep Kumar</span></h1>
+            <h2>Full Stack Developer</h2>
+            <p>
+                I build web applications and interactive digital experiences
+                using modern technologies.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <p class="tag">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+        <article class="about-card">
+            <p>
+                I am a B.Tech Computer Science and Engineering student at
+                Bihar Engineering University, Patna, graduating in 2027.
+                I enjoy developing full-stack applications and solving
+                real-world problems through technology.
+            </p>
+            <p>
+                My interests include web development, React Native,
+                backend development and data structures and algorithms.
+            </p>
+        </article>
+    </section>
+
+    <section id="skills" class="section">
+        <p class="tag">WHAT I WORK WITH</p>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><h3>Frontend</h3><p>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS</p></div>
+            <div class="skill-card"><h3>Backend</h3><p>Node.js, Express.js, PHP, REST APIs, FastAPI</p></div>
+            <div class="skill-card"><h3>Database</h3><p>MongoDB, MySQL, PostgreSQL, Firebase</p></div>
+            <div class="skill-card"><h3>Programming</h3><p>C++, C, Python, JavaScript, SQL</p></div>
+            <div class="skill-card"><h3>Mobile</h3><p>React Native, Expo</p></div>
+            <div class="skill-card"><h3>Tools</h3><p>Git, GitHub, VS Code, Postman</p></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <p class="tag">MY RECENT WORK</p>
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <article class="project-card">
+                <h3>CompetiX</h3>
+                <p>A MERN-based event management platform featuring online contests and real-time leaderboards.</p>
+                <a href="https://github.com/sandeepkumar23f/Event-Management" target="_blank" rel="noopener">GitHub →</a>
+            </article>
+
+            <article class="project-card">
+                <h3>IntervueX</h3>
+                <p>An AI-powered interview preparation application with role-based interview experiences.</p>
+                <span>Next.js · Express · MongoDB</span>
+            </article>
+
+            <article class="project-card">
+                <h3>Quiz Arena</h3>
+                <p>An online quiz application designed to provide an interactive quiz experience.</p>
+                <a href="https://quiz-arena-gecsv.onrender.com/" target="_blank" rel="noopener">Live Project →</a>
+            </article>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <p class="tag">MY JOURNEY</p>
+        <h2>Experience</h2>
+        <article class="experience-card">
+            <h3>Software Developer Intern</h3>
+            <p>Unbottled Wellness | June 2026 – July 2026</p>
+            <p>Worked on React Native application interfaces using Expo and TypeScript, including UI improvements and component development.</p>
+        </article>
+    </section>
+
+    <section class="section">
+        <p class="tag">ACADEMIC BACKGROUND</p>
+        <h2>Education</h2>
+        <table>
+            <thead>
+                <tr><th>Qualification</th><th>Institution</th><th>Year</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>B.Tech CSE</td><td>Bihar Engineering University</td><td>2023–2027</td></tr>
+            </tbody>
+            <tfoot>
+                <tr><td colspan="3">Expected Graduation: 2027</td></tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section id="contact" class="section">
+        <p class="tag">LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+
+        <form id="contactForm" action="contact.php" method="POST">
+            <input type="text" name="name" id="name" placeholder="Your name" required minlength="2">
+            <input type="email" name="email" id="email" placeholder="Your email" required>
+            <select name="subject" required>
+                <option value="">Select subject</option>
+                <option value="Project">Project</option>
+                <option value="Internship">Internship</option>
+                <option value="Other">Other</option>
+            </select>
+            <textarea name="message" id="message" placeholder="Your message" required minlength="10"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" aria-live="polite"></p>
+        </form>
+
+        <p class="social-links">
+            <a href="https://github.com/sandeepkumar23f" target="_blank" rel="noopener">GitHub</a> |
+            <a href="https://my-portfolio12s.netlify.app/" target="_blank" rel="noopener">Portfolio</a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Sandeep Kumar. Built with HTML, CSS & JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
