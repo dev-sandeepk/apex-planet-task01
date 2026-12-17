@@ -1,18 +1,39 @@
 
-<?php
-$name = "Sandeep Kumar";
-$skills = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Introduction</title>
+</head>
+<body>
 
-echo "<h1>Hello, World!</h1>";
-echo "<h2>Welcome, $name</h2>";
+    <h1>My First PHP Program</h1>
 
-echo "<h3>My Skills:</h3><ul>";
+    <?php
+        $name = "Sandeep Kumar";
+        $course = "Computer Science and Engineering";
+        $year = 2027;
 
-foreach ($skills as $skill) {
-    echo "<li>" . htmlspecialchars($skill) . "</li>";
-}
+        echo "<h2>Hello, World!</h2>";
+        echo "<p>Name: " . $name . "</p>";
+        echo "<p>Branch: " . $course . "</p>";
+        echo "<p>Graduation Year: " . $year . "</p>";
 
-echo "</ul>";
+        $numbers = array(10, 20, 30, 40, 50);
 
-echo "<p>PHP Version: " . phpversion() . "</p>";
-?>
+        echo "<h3>Array Elements</h3>";
+
+        foreach ($numbers as $number) {
+            echo $number . " ";
+        }
+
+        function calculateSum($a, $b) {
+            return $a + $b;
+        }
+
+        echo "<p>Sum: " . calculateSum(10, 20) . "</p>";
+    ?>
+
+</body>
+</html>
